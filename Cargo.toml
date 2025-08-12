@@ -1,0 +1,19 @@
+[package]
+name = "wasm-untyped-message"
+version = "0.1.0"
+edition = "2024"
+
+[workspace]
+package.edition = "2024"
+resolver = "3"
+members = ["plugin"]
+
+
+[dependencies]
+anyhow = "1"
+wasmtime = { workspace = true }
+wasmtime-wasi = "35"
+
+[workspace.dependencies]
+wit-bindgen = "0.43"
+wasmtime = "35"

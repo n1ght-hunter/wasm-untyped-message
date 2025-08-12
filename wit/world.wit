@@ -1,0 +1,20 @@
+package testing:app;
+
+interface types {
+    resource message {
+         /// clone the message
+        clone: func() -> message;
+    }
+}
+
+
+world app {
+    use types.{message};
+
+    export types;
+
+    export consume-message: func(message: message);
+
+   
+    export create-message: func() -> message;
+}
